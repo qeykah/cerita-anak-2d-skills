@@ -100,3 +100,11 @@ Periksa keamanan anak, konsistensi tokoh, anti 3D, audio, dan teks. Sesudah itu 
 - Sebut pendampingan orang tua bila kegiatan dalam cerita perlu diawasi.
 - Demo satu shot dulu sebelum produksi besar.
 - Produksi besar dan publikasi menunggu persetujuan pemilik kanal.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk gerakan lembut dan keajaiban visual yang aman untuk anak.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
